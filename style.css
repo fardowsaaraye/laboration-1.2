@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+    }
+
+body {
+    margin: 0;
+    }
+
+/* Header */
+
+.header-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    opacity: 0.75;
+    display: block;
+     }
+.header-sektion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 80px;
+     }
+
+/* Logotyp */
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+    }
+
+/* Navigering */ 
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav a {
+    text-decoration: none;
+    color: #4a382c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+}
+
+/* Huvudinnehåll */  
+main {
+    padding: 40px 80px;
+    }
+
+.intro {
+    max-width: 900px;
+    }
+
+/* Brödtext  */ 
+.intro p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+ }
+
+/* Bildserie */ 
+.bildserie {
+    margin-top: 50px;
+ }
+ 
+ /* Rubrik för bildserie */ 
+
