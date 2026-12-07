@@ -4,6 +4,7 @@
 
 body {
     margin: 0;
+
     }
 
 /* Header */
@@ -14,11 +15,15 @@ body {
     opacity: 0.75;
     display: block;
      }
+header {
+    background-color: #E8DCCB;
+    }
 .header-sektion {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 80px;
+    padding: 0px 80px;
+    height: 80px;
      }
 
 /* Logotyp */
@@ -26,6 +31,7 @@ body {
     width: 140px;
     height: auto;
     display: block;
+    margin-top: 19px;
     }
 
 /* Navigering */ 
