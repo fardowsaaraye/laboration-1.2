@@ -111,7 +111,7 @@ main {
 .bildpar p {
     text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 17px;
+    font-size: 18px;
     margin-top: 10px;
     }
 .bildredigering-intro {
@@ -130,6 +130,18 @@ main {
     font-family: "Cormorant Garamond", serif;
     font-size: 18px;
     line-height: 1.7;
+}
+/* Redigeringsbeskrivningen */ 
+
+.Redigeringsbeskrivning {
+max-width: 600px;
+margin-top: 20px;
+margin-bottom: 70px;
+}
+
+.Redigeringsbeskrivning p {
+ font-size: 18px;
+ line-height: 1.5;
 }
 
 
