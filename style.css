@@ -114,6 +114,24 @@ main {
     font-size: 17px;
     margin-top: 10px;
     }
+.bildredigering-intro {
+    max-width: 600px;
+    margin-bottom: 60px;
+}
+
+.bildredigering-intro h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+}
+.bildredigering-intro p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
 
 /* Responsiv design för mobil */ 
 @media (max-width: 768px) {
