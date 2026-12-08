@@ -95,6 +95,25 @@ main {
     display: block;
 }
 
+/* Bildredigering */
+.bildpar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+   } 
+.bildpar img {
+    width: 100%;
+    height: 670px;
+    object-fit: cover;
+    display: block;
+     }
+
+.bildpar p {
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 17px;
+    margin-top: 10px;
+    }
 
 /* Responsiv design för mobil */ 
 @media (max-width: 768px) {
