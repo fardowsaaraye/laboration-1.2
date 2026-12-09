@@ -73,7 +73,7 @@ main {
  }
  
  /* Rubrik för bildserie */ 
- .bildserie h2 {
+ .bildserie h1 {
     font-family: "Cormorant Garamond", serif;
     font-weight: 600;
     font-size: 28px;
@@ -153,7 +153,7 @@ margin-bottom: 70px;
     margin: 0 auto;
 }
 .om-mig-text h1 {
- font-size: 40px;
+ font-size: 30px;
  font-weight: 600;
  margin-bottom: 20px;
 }
