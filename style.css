@@ -144,6 +144,7 @@ margin-bottom: 70px;
  line-height: 1.5;
 }
 /* Om mig sidan */ 
+
 .om-mig {
     display: flex;
     align-items: center;
@@ -237,6 +238,8 @@ nav a {
    .bildpar p {
     margin-top: 2px;
     }
+
+    /* Om mig sidan */
 
     .om-mig {
         flex-direction: column;
